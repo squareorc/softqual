@@ -54,3 +54,4 @@ class Checkout:
         remaining = cnt % discount.nbrItems
         total += remaining * self.prices[item]
         return total
+ 
