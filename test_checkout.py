@@ -49,3 +49,4 @@ def test_canApplyDiscountWithOtherItems(checkout):
     for _ in range(2):
         checkout.addItem("b")
     assert checkout.calculateTotal() == 6
+  
